@@ -38,13 +38,13 @@
 		learning_per_piety_level = 1
 	}
 	county_modifier = {
-		tax_mult = 0.15
-		development_growth_factor = 0.3
-		development_growth = 0.3
+		religious_tax_mult = 0.15
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.1
 	}
 	
 	province_modifier = {
-		monthly_income = 2
+		monthly_religious_tax = 2
 	}
 
 	on_complete = {
@@ -61,8 +61,6 @@
 		}
 	}
 	
-	type = special
-
 	flag = travel_point_of_interest_religious
 }
 
@@ -100,19 +98,17 @@ utrecht_cathedral_01 = {
 	}
 
 	county_modifier = {
-		development_growth = 0.2
+		prosperity_growth = 0.05
 	}
 
 	province_modifier = {
-		tax_mult = 0.1
-		monthly_income = 1
+		religious_tax_mult = 0.1
+		monthly_religious_tax = 1
 	}
 	
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 	
 	flag = travel_point_of_interest_religious
 }
@@ -158,14 +154,14 @@ chartres_cathedral_01 = {
 		monthly_dynasty_prestige_mult = 0.05
 	}
 	county_modifier = {
-		county_opinion_add = 5
-		tax_mult = 0.2
-		development_growth_factor = 0.3
-		development_growth = 0.3
+		popular_opinion_add = building_minor_popular_opinion_gain
+		religious_tax_mult = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.1
 	}
 	
 	province_modifier = {
-		monthly_income = 2
+		monthly_religious_tax = 2
 	}
 
 	on_complete = {
@@ -182,8 +178,6 @@ chartres_cathedral_01 = {
 		}
 	}
 	
-	type = special
-
 	flag = travel_point_of_interest_religious
 }
 
@@ -214,11 +208,11 @@ temple_of_nehalennia_01 = {
 		character_travel_safety_mult = 0.3
 	}
 	county_modifier = {
-		tax_mult = 0.1
-		development_growth_factor = 0.1
+		religious_tax_mult = 0.1
+		prosperity_growth_factor = 0.1
 	}
 	province_modifier = {
-		monthly_income = 1
+		monthly_religious_tax = 1
 	}
 
 	on_complete = {
@@ -235,8 +229,6 @@ temple_of_nehalennia_01 = {
 		}
 	}
 	
-	type = special
-
 	flag = travel_point_of_interest_religious
 }
 
@@ -248,7 +240,7 @@ drenthe_megaliths_01 = {
 
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_stonehenge.dds"
+	type_icon = "special_buildings/stonehenge.dds"
 	
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -275,8 +267,6 @@ drenthe_megaliths_01 = {
 		}
 	}
 	
-	type = special
-
 	flag = travel_point_of_interest_religious
 }
 
@@ -305,13 +295,13 @@ ypres_cloth_hall_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.05
 	}
 	
 	province_modifier = {
-		monthly_income = 2
-		tax_mult = 0.05
+		monthly_commerce_tax = 2
+		commerce_tax_mult = 0.05
 	}
 
 	on_complete = {
@@ -326,8 +316,6 @@ ypres_cloth_hall_01 = {
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 	
 	flag = travel_point_of_interest_economic
 }
@@ -379,8 +367,6 @@ koudenberg_palace_01 = {
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 }
 
 saint_bavos_cathedral_01 = {
@@ -413,14 +399,14 @@ saint_bavos_cathedral_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.05
 	}
 	
 	province_modifier = {
-		tax_mult = 0.1
+		religious_tax_mult = 0.1
 		levy_size = 0.1
-		monthly_income = 1
+		monthly_religious_tax = 1
 	}
 
 	on_complete = {
@@ -457,8 +443,6 @@ saint_bavos_cathedral_01 = {
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 }
 
 antwerp_cathedral_01 = {
@@ -497,14 +481,14 @@ antwerp_cathedral_01 = {
 	}
 
 	county_modifier = {
-		development_growth = 0.2
-		county_opinion_add = 5
+		prosperity_growth = 0.1
+		popular_opinion_add = building_minor_popular_opinion_gain
 	}
 
 	province_modifier = {
-		tax_mult = 0.2
+		religious_tax_mult = 0.2
 		levy_size = 0.2
-		monthly_income = 2
+		monthly_religious_tax = 2
 	}
 
 	on_complete = {
@@ -539,8 +523,6 @@ antwerp_cathedral_01 = {
 		base = 100
 	}
 	
-	type = special
-	
 	flag = travel_point_of_interest_religious
 }
 
@@ -574,8 +556,6 @@ upstalsboom_01 = {
 		}
 	}
 	
-	type = special
-
 	flag = travel_point_of_interest_diplomatic
 }
 
@@ -603,14 +583,14 @@ munster_paulus_dom_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.05
 	}
 	
 	province_modifier = {
-		tax_mult = 0.1
+		religious_tax_mult = 0.1
 		levy_size = 0.1
-		monthly_income = 1
+		monthly_religious_tax = 1
 	}
 
 	on_complete = {
@@ -647,8 +627,6 @@ munster_paulus_dom_01 = {
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 }
 
 liege_city_cathedral_01 = {
@@ -674,14 +652,14 @@ liege_city_cathedral_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.05
 	}
 	
 	province_modifier = {
-		tax_mult = 0.1
+		religious_tax_mult = 0.1
 		levy_size = 0.1
-		monthly_income = 1
+		monthly_religious_tax = 1
 	}
 
 	on_complete = {
@@ -718,8 +696,6 @@ liege_city_cathedral_01 = {
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 }
 
 irminsul_01 = {
@@ -752,14 +728,14 @@ irminsul_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.05
 	}
 	
 	province_modifier = {
-		tax_mult = 0.1
+		religious_tax_mult = 0.1
 		levy_size = 0.1
-		monthly_income = 1
+		monthly_religious_tax = 1
 	}
 
 	on_complete = {
@@ -796,6 +772,4 @@ irminsul_01 = {
 	ai_value = {
 		base = 100
 	}
-	
-	type = special
 }

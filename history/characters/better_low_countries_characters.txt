@@ -78,6 +78,10 @@
 			add_character_flag = do_not_generate_starting_family
 		}
 	}
+
+	870.1.1 = {
+		death = yes
+	}
 }
 
 #Brammert van de Ellert-en-Brammertsaga
@@ -112,6 +116,10 @@
 			add_character_flag = has_scripted_appearance
 			add_character_flag = do_not_generate_starting_family
 		}
+	}
+
+	870.1.1 = {
+		death = yes
 	}
 }
 
@@ -149,6 +157,10 @@
             set_relation_rival = character:941003 #Hates giants for kidnapping her
             set_relation_rival = character:941004
 		}
+	}
+
+	930.1.1 = {
+		death = yes
 	}
 }
 

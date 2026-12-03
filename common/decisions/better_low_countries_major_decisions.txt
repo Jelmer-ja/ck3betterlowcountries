@@ -25,7 +25,11 @@ form_netherlands_kingdom_decision = {
 			}
 		}
 		#No kings or emperors.
-		highest_held_title_tier <= tier_duchy
+		OR = {
+			highest_held_title_tier <= tier_duchy
+			primary_title = title:k_lotharingia
+			primary_title = title:k_frisia
+		}
 		#Must be within an empire.
 		OR = {
 			culture = { has_cultural_pillar = heritage_central_germanic }
@@ -334,6 +338,14 @@ form_new_saxony_kingdom_decision = {
 				name = flag_formed_new_saxony_kingdom
 				value = root
 			}
+			if = {
+				limit = {
+					title:k_east_francia.de_jure_liege = title:e_hre
+				}
+				title:k_saxony = {
+					set_de_jure_liege_title = title:e_hre
+				}
+			}
 		}
 	}
 	
@@ -552,6 +564,14 @@ restore_pagan_saxony_decision = {
 			set_global_variable = {
 				name = flag_restored_pagan_saxony
 				value = root
+			}
+			if = {
+				limit = {
+					title:k_east_francia.de_jure_liege = title:e_hre
+				}
+				title:k_saxony = {
+					set_de_jure_liege_title = title:e_hre
+				}
 			}
 		}
 	}

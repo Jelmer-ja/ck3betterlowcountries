@@ -54,23 +54,37 @@ blc_setup_on_actions = {
             title:c_ribe = { set_county_culture = culture:frisian }
             title:c_vianden = { set_county_culture = culture:franconian }
         }
+        if = {
+            limit = { current_date >= 1000.1.1 }
+            # Move all duchies de jure belonging to the kingdom of Aquitaine to the kingdom of France
+            title:k_aquitaine = {
+                every_in_de_jure_hierarchy = {
+                    limit = { tier = tier_duchy }
+                    add_to_list = aquitaine_duchies
+                }
+            }
+            every_in_list = {
+                list = aquitaine_duchies
+                set_de_jure_liege_title = title:k_france
+            }
+        }
 
         # Place special building slots and buildings
         ##Place special building slots
-        #province:2105 = { holder = { add_special_building_slot = koudenberg_palace_01 } }
-        #province:2125 = { holder = { add_special_building_slot = ypres_cloth_hall_01 } }
-        #province:2424 = { holder = { add_special_building_slot = utrecht_cathedral_01 } }
-        #province:2115 = { holder = { add_special_building_slot = saint_bavos_cathedral_01 } }
-        #province:2184 = { holder = { add_special_building_slot = notre_dame_amiens_01 } }
-        #province:2322 = { holder = { add_special_building_slot = chartres_cathedral_01 } }
-        #province:2112 = { holder = { add_special_building_slot = temple_of_nehalennia_01 } }
-        #province:2106 = { holder = { add_special_building_slot = antwerp_cathedral_01 } }
-        #province:2097 = { holder = { add_special_building_slot = liege_city_cathedral_01 } }
+        province:2105 = { add_special_district_slot = koudenberg_palace_01_district }
+        province:2125 = { add_special_district_slot = ypres_cloth_hall_01_district }
+        province:2424 = { add_special_district_slot = utrecht_cathedral_01_district }
+        province:2115 = { add_special_district_slot = saint_bavos_cathedral_01_district }
+        province:2184 = { add_special_district_slot = notre_dame_amiens_01_district }
+        province:2322 = { add_special_district_slot = chartres_cathedral_01_district }
+        province:2112 = { add_special_district_slot = temple_of_nehalennia_01_district }
+        province:2106 = { add_special_district_slot = antwerp_cathedral_01_district }
+        province:2097 = { add_special_district_slot = liege_city_cathedral_01_district }
 
         ##Place special buildings
-        #province:2417 = { holder = { add_special_building = drenthe_megaliths_01 } }
-        #province:2418 = { holder = { add_special_building = upstalsboom_01 } }
-        #province:2670 = { holder = { add_special_building = munster_paulus_dom_01 } }
+        province:2420 = { add_special_district = drenthe_megaliths_01_district }
+        province:2418 = { add_special_district = upstalsboom_01_district }
+        province:2670 = { add_special_district = munster_paulus_dom_01_district }
 
         # Move the capital of Picardy from Vermandois to Amiens
         title:d_picardy = {
@@ -104,7 +118,7 @@ blc_setup_on_actions = {
             }
         }
 
-        # Move the capital of Picardy from Vermandois to Amiens
+        # Move the capital of Hainaut to the county of Hainaut
         title:d_hainaut = {
             title_capital_county = { save_scope_as = old_capital }
             set_capital_county = title:c_hainaut
@@ -123,14 +137,14 @@ blc_setup_on_actions = {
                 scope:current_duchy = {
                     every_de_jure_county = {
                         limit = {
-                            NOT = { this = title:c_amiens }
+                            NOT = { this = title:c_hainaut }
                         }
                         set_de_jure_liege_title = scope:placeholder_duchy
-                        add_to_list = correction_list
+                        add_to_list = correction_list_hainaut
                     }
                 }
                 every_in_list = {
-                    list = correction_list
+                    list = correction_list_hainaut
                     set_de_jure_liege_title = scope:current_duchy
                 }
             }

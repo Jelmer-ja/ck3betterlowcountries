@@ -53,6 +53,7 @@ custom_core_greater_frisia = {
 		c_frisia
 		c_dokkum
 		c_ostfriesland
+		c_ostringen
 
 		#d_slesvig
 		c_ribe

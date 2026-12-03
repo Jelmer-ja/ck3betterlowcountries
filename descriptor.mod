@@ -5,5 +5,5 @@ tags={
 }
 name="Better Low Countries"
 picture="thumbnail.png"
-supported_version="1.21.0.3"
+supported_version="1.21.1"
 remote_file_id="3625741723"

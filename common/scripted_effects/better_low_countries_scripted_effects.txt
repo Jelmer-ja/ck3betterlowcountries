@@ -212,8 +212,14 @@ form_netherlands_scripted_effect = {
 	title:d_brabant = { set_de_jure_liege_title = title:k_netherlands }
 	title:d_luxembourg = { set_de_jure_liege_title = title:k_netherlands }
 	title:d_liege = { set_de_jure_liege_title = title:k_netherlands }
+	title:d_hainaut = { set_de_jure_liege_title = title:k_netherlands }
 	if = {
-		limit = { completely_controls = title:d_frisia }
+		limit = { 
+			OR = {
+				completely_controls = title:d_frisia 
+				has_title = title:k_frisia
+			}
+		}
 		title:d_frisia = { set_de_jure_liege_title = title:k_netherlands }
 	}
 	else = { custom_tooltip = form_netherlands_kingdom_decision_effect_frisia_tooltip }
@@ -266,6 +272,13 @@ form_netherlands_scripted_effect = {
 			set_de_jure_liege_title = scope:previous_kingdom.de_jure_liege
 		}
 	}
+
+	#Destroy the kingdom of Frisia if someone holds it
+	if = {
+		limit = { exists = title:k_frisia.holder }
+		title:k_frisia.holder = { destroy_title = title:k_frisia }
+	}
+
 	add_prestige = major_prestige_gain
 }
 

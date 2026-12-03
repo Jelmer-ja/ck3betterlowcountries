@@ -955,6 +955,10 @@ e_germany = {
 
 			capital = c_nedersticht #Utrecht
 
+			cultural_names = {
+				name_list_frisian = cn_utert
+			}
+
 			c_nedersticht = {
 				color = { 160 100 10 }
 
@@ -1064,12 +1068,18 @@ e_germany = {
 						name_list_walloon = cn_groningue
 						name_list_picard = cn_groningue
 						name_list_frisian = cn_grins
+						name_list_saxon = cn_gronnen
 					}
 				}
 				b_hunsingo = {
 					province = 13371
 
 					color = { 200 145 40 }
+
+					cultural_names = {
+						name_list_saxon = cn_hunzengo
+						name_list_frisian = cn_hunzegoa
+					}
 				}
 				b_steenwijk = {
 					province = 2452
@@ -1087,6 +1097,18 @@ e_germany = {
 			color = { 190 90 10 }
 
 			capital = c_dokkum
+
+			cultural_names = {
+				name_list_french = cn_frise
+				name_list_walloon = cn_frise
+				name_list_picard = cn_frise
+				name_list_frisian = cn_fryslan
+				name_list_dutch = cn_friesland
+				name_list_bavarian = cn_friesland
+				name_list_saxon = cn_frieslaand
+				name_list_franconian = cn_friesland
+				name_list_swabian = cn_friesland
+			}
 
 			c_dokkum = {
 				color = { 190 90 10 }
@@ -1131,6 +1153,10 @@ e_germany = {
 					province = 2418
 
 					color = { 205 70 5 }
+					
+					cultural_names = {
+						name_list_dutch = cn_embden
+					}
 				}
 				b_norden = {
 					province = 13372
@@ -1141,10 +1167,19 @@ e_germany = {
 					province = 13373
 
 					color = { 205 70 5 }
+
+					cultural_names = {
+						name_list_frisian = cn_auwerk
+					}
 				}
 			}
 			c_ostringen = {
 				color = { 224 107 19 }
+
+				cultural_names = {
+					name_list_frisian = cn_jeverland
+					name_list_dutch = cn_jeverland
+				}
 
 				b_wilhelmshaven = {
 					province = 2437
@@ -1245,6 +1280,7 @@ e_germany = {
 				name_list_saxon = cn_luxemburg
 				name_list_swabian = cn_luxemburg
 				name_list_bavarian = cn_luxemburg
+				name_list_walloon = cn_lissembork
 			}
 
 			capital = c_luxembourg #Luxembourg
@@ -1258,6 +1294,7 @@ e_germany = {
 					name_list_saxon = cn_luxemburg
 					name_list_swabian = cn_luxemburg
 					name_list_bavarian = cn_luxemburg
+					name_list_walloon = cn_lissembork
 				}
 
 				b_luxembourg = {
@@ -1271,6 +1308,7 @@ e_germany = {
 						name_list_saxon = cn_luxemburg
 						name_list_swabian = cn_luxemburg
 						name_list_bavarian = cn_luxemburg
+						name_list_walloon = cn_lissembork
 					}
 				}
 				b_arlon = {
@@ -1283,6 +1321,8 @@ e_germany = {
 						name_list_saxon = cn_arel
 						name_list_swabian = cn_arel
 						name_list_bavarian = cn_arel
+						name_list_dutch = cn_arel
+						name_list_walloon = cn_arlon_walloon
 					}
 				}
 				b_bastogne = {
@@ -1306,6 +1346,10 @@ e_germany = {
 					province = 2699
 
 					color = { 130 156 201 }
+					
+					cultural_names = {
+						name_list_dutch = cn_viyane
+					}
 				}
 				b_diekirch = {
 					province = 2089
@@ -1389,6 +1433,15 @@ e_germany = {
 					province = 13369
 
 					color = { 126 138 226 }
+
+					cultural_names = {
+						name_list_franconian = cn_mittelberg
+						name_list_saxon = cn_mittelberg
+						name_list_swabian = cn_mittelberg
+						name_list_bavarian = cn_mittelberg
+						name_list_walloon = cn_mady #spurious, Gaumais
+						name_list_dutch = cn_middelberg #spurious, unattested
+					}
 				}
 			}
 		}
@@ -1447,6 +1500,10 @@ e_germany = {
 					province = 13366
 
 					color = { 90 95 135 }
+
+					cultural_names = {
+						name_list_walloon = cn_derbu
+					}
 				}
 			}
 
@@ -1456,6 +1513,8 @@ e_germany = {
 				cultural_names = {
 					name_list_french = cn_looz
 					name_list_norman = cn_looz
+					name_list_walloon = cn_looz
+					name_list_picard = cn_looz
 				}
 
 				b_loon = {
@@ -1466,6 +1525,8 @@ e_germany = {
 					cultural_names = {
 						name_list_french = cn_looz
 						name_list_norman = cn_looz
+						name_list_walloon = cn_looz
+						name_list_picard = cn_looz
 					}
 				}
 				b_hasselt = {
@@ -1481,6 +1542,8 @@ e_germany = {
 					cultural_names = {
 						name_list_french = cn_tirlemont
 						name_list_norman = cn_tirlemont
+						name_list_walloon = cn_tirlemont
+						name_list_picard = cn_tirlemont
 					}
 				}
 			}
@@ -1493,6 +1556,7 @@ e_germany = {
 					name_list_saxon = cn_stablo
 					name_list_swabian = cn_stablo
 					name_list_bavarian = cn_stablo
+					name_list_walloon = cn_stavleu
 				}
 
 				b_stavelot = {
@@ -1505,6 +1569,7 @@ e_germany = {
 						name_list_saxon = cn_stablo
 						name_list_swabian = cn_stablo
 						name_list_bavarian = cn_stablo
+						name_list_walloon = cn_stavleu
 					}
 				}
 				b_la_roche = {
@@ -1527,6 +1592,7 @@ e_germany = {
 
 					cultural_names = {
 						name_list_walloon = cn_sint_houbert
+						name_list_dutch = cn_sint_hubertus
 					}
 				}
 			}
@@ -1564,6 +1630,7 @@ e_germany = {
 
 					cultural_names = {
 						name_list_dutch = cn_gembloers
+						name_list_walloon = cn_djiblou
 					}
 				}
 				b_charleroi = {
@@ -1625,6 +1692,7 @@ e_germany = {
 
 					cultural_names = {
 						name_list_dutch = cn_nijvel
+						name_list_walloon = cn_nivele
 					}
 				}
 			}
@@ -1702,6 +1770,13 @@ e_germany = {
 			c_taxandria = {
 				color = { 138 105 154 }
 
+				cultural_names = {
+					name_list_walloon = cn_toxandrie_french
+					name_list_french = cn_toxandrie_french
+					name_list_picard = cn_toxandrie_french
+					name_list_dutch = cn_toxandrie
+				}
+
 				b_shertogenbosch = {
 					province = 13360
 
@@ -1710,6 +1785,8 @@ e_germany = {
 					cultural_names = {
 						name_list_french = cn_bois_le_duc
 						name_list_norman = cn_bois_le_duc
+						name_list_picard = cn_bois_le_duc
+						name_list_walloon = cn_bois_le_duc
 					}
 				}
 				b_tilburg = {
@@ -1732,9 +1809,18 @@ e_germany = {
 		}
 		
 		d_hainaut = {
-			color = { 130 95 165 }
+			color = { 130 105 175 }
 			
-			capital = c_vermandois
+			capital = c_hainaut
+
+			cultural_names = {
+				name_list_dutch = cn_henegouwen
+				name_list_franconian = cn_hennegau
+				name_list_saxon = cn_hennegau
+				name_list_swabian = cn_hennegau
+				name_list_bavarian = cn_hennegau
+				name_list_walloon = cn_hinnot
+			}
 
 			c_hainaut = {
 				color = { 110 95 145 }
@@ -1745,6 +1831,7 @@ e_germany = {
 					name_list_saxon = cn_hennegau
 					name_list_swabian = cn_hennegau
 					name_list_bavarian = cn_hennegau
+					name_list_walloon = cn_hinnot
 				}
 
 				b_mons = {
@@ -1759,6 +1846,7 @@ e_germany = {
 						name_list_swabian = cn_bergen_mons
 						name_list_bavarian = cn_bergen_mons
 						name_list_picard = cn_bergen_mont
+						name_list_walloon = cn_mont_walloon
 					}
 				}
 				b_valenciennes = {
@@ -1768,6 +1856,7 @@ e_germany = {
 
 					cultural_names = {
 						name_list_dutch = cn_valencijn
+						name_list_picard = cn_valinciennes
 					}
 				}
 				b_ath = {
@@ -1829,6 +1918,12 @@ e_germany = {
 					province = 13357
 
 					color = { 70 63 106 }
+
+					cultural_names = {
+						name_list_dutch = cn_avenne
+						name_list_picard = cn_avinne
+						name_list_walloon = cn_avennes
+					}
 				}
 				b_malboden = {
 					province = 2121
@@ -4688,12 +4783,17 @@ e_france = {
 			}
 		}
 		
-		
-		
 		d_picardy = {
 			color = { 72 86 220 }
 			
 			capital = c_vermandois
+
+			cultural_names = {
+				name_list_dutch = cn_picardie_dutch
+				name_list_french = cn_picardie_french
+				name_list_walloon = cn_picardie_french
+				name_list_picard = cn_picardie_french
+			}
 
 			c_valois = {
 				color = { 15 40 210 }
@@ -4730,11 +4830,19 @@ e_france = {
 					province = 2399
 
 					color = { 20 50 220 }
+
+					cultural_names = {
+						name_list_dutch = cn_louwen
+					}
 				}
 				b_guise = {
 					province = 13375
 
 					color = { 20 50 220 }
+
+					cultural_names = {
+						name_list_dutch = cn_wieze
+					}
 				}
 				b_roucy = {
 					province = 2400
@@ -5677,6 +5785,17 @@ e_france = {
 
 			capital = c_brugge
 
+			cultural_names = {
+				name_list_french = cn_flandres
+				name_list_walloon = cn_flandres
+				name_list_picard = cn_flindes
+				name_list_dutch = cn_vlaanderen
+				name_list_bavarian = cn_flandern
+				name_list_saxon = cn_flandern
+				name_list_franconian = cn_flandern
+				name_list_swabian = cn_flandern
+			}
+
 			c_brugge = {
 				color = { 65 95 180 }
 
@@ -5825,6 +5944,7 @@ e_france = {
 
 				cultural_names = {
 					name_list_dutch = cn_rijsel
+					name_list_picard = cn_lile
 				}
 
 				b_lille = {
@@ -5834,6 +5954,7 @@ e_france = {
 
 					cultural_names = {
 						name_list_dutch = cn_rijsel
+						name_list_picard = cn_lile
 					}
 				}
 				b_courtrai = {
@@ -5852,6 +5973,7 @@ e_france = {
 
 					cultural_names = {
 						name_list_dutch = cn_dowaai
+						name_list_picard = cn_doi
 					}
 				}
 				b_tournai = {
@@ -5880,10 +6002,16 @@ e_france = {
 
 			cultural_names = {
 				name_list_dutch = cn_artesie
+				name_list_picard = cn_artoe
 			}
 
 			c_artois = {
 				color = { 47 81 201 }
+
+				cultural_names = {
+					name_list_dutch = cn_artesie
+					name_list_picard = cn_artoe
+				}
 
 				b_arras = {
 					province = 13345
@@ -5892,6 +6020,7 @@ e_france = {
 
 					cultural_names = {
 						name_list_dutch = cn_atrecht
+						name_list_picard = cn_aros
 					}
 				}
 				b_aire = {
@@ -5910,6 +6039,7 @@ e_france = {
 
 					cultural_names = {
 						name_list_dutch = cn_betun
+						name_list_picard = cn_bethinne
 					}
 				}
 				b_saint_pol = {
@@ -5919,6 +6049,7 @@ e_france = {
 
 					cultural_names = {
 						name_list_dutch = cn_sint_pols
+						name_list_picard = cn_st_po
 					}
 				}
 			}
@@ -5955,6 +6086,7 @@ e_france = {
 
 					cultural_names = {
 						name_list_dutch = cn_abbekerke
+						name_list_picard = cn_advile
 					}
 				}
 				b_hesdin = {
@@ -6006,6 +6138,10 @@ e_france = {
 					province = 13349
 
 					color = { 80 90 170 }
+
+					cultural_names = {
+						name_list_dutch = cn_kassel
+					}
 				}
 			}
 		}

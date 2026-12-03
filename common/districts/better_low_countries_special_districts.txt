@@ -1,0 +1,142 @@
+notre_dame_amiens_01_district = {
+	primary_building = notre_dame_amiens_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_romanesque_church_exterior.dds"
+	}
+
+	type = special
+}
+
+utrecht_cathedral_01_district = {
+	primary_building = utrecht_cathedral_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_gothic_cathedral_interior.dds"
+	}
+
+	type = special
+}
+
+chartres_cathedral_01_district = {
+	primary_building = chartres_cathedral_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_gothic_cathedral_interior.dds"
+	}
+
+	type = special
+}
+
+temple_of_nehalennia_01_district = {
+	primary_building = temple_of_nehalennia_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/ep2_holysite_tribal.dds"
+	}
+
+	type = special
+}
+
+drenthe_megaliths_01_district = {
+	primary_building = drenthe_megaliths_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/ep2_holysite_tribal.dds"
+	}
+
+	type = special
+}
+
+ypres_cloth_hall_01_district = {
+	primary_building = ypres_cloth_hall_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_romanesque_church_exterior.dds"
+	}
+
+	type = special
+}
+
+koudenberg_palace_01_district = {
+	primary_building = koudenberg_palace_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_romanesque_church_exterior.dds"
+	}
+
+	type = special
+}
+
+saint_bavos_cathedral_01_district = {
+	primary_building = saint_bavos_cathedral_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_gothic_cathedral_interior.dds"
+	}
+
+	type = special
+}
+
+antwerp_cathedral_01_district = {
+	primary_building = antwerp_cathedral_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_gothic_cathedral_interior.dds"
+	}
+
+	type = special
+}
+
+upstalsboom_01_district = {
+	primary_building = upstalsboom_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/ep2_holysite_tribal.dds"
+	}
+
+	type = special
+}
+
+munster_paulus_dom_01_district = {
+	primary_building = munster_paulus_dom_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_gothic_cathedral_interior.dds"
+	}
+
+	type = special
+}
+
+liege_city_cathedral_01_district = {
+	primary_building = liege_city_cathedral_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/pam_gothic_cathedral_interior.dds"
+	}
+
+	type = special
+}
+
+irminsul_01_district = {
+	primary_building = irminsul_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/ep2_holysite_tribal.dds"
+	}
+
+	type = special
+}
