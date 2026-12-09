@@ -835,7 +835,7 @@ ubbe_abandon_walcheren_decision = {
 		}
 		set_global_variable = {
 			name = flag_ubbe_left
-			value = true
+			value = yes
 		}
 		trigger_event = { id = better_low_countries_decisions.0008 }
 	}

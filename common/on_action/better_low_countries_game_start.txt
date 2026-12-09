@@ -80,6 +80,7 @@ blc_setup_on_actions = {
         province:2112 = { add_special_district_slot = temple_of_nehalennia_01_district }
         province:2106 = { add_special_district_slot = antwerp_cathedral_01_district }
         province:2097 = { add_special_district_slot = liege_city_cathedral_01_district }
+        province:2847 = { add_special_district_slot = irminsul_01_district }
 
         ##Place special buildings
         province:2420 = { add_special_district = drenthe_megaliths_01_district }

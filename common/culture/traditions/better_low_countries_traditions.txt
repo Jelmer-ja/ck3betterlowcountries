@@ -19,7 +19,7 @@
 
     character_modifier = {
 		tyranny_gain_mult = 0.5
-		monthly_county_control_growth_factor = -0.3
+		monthly_control_change_when_below_baseline_mult = -0.3
         opinion_of_liege = -30
         diplomacy = -3
 		men_at_arms_recruitment_cost = 0.5

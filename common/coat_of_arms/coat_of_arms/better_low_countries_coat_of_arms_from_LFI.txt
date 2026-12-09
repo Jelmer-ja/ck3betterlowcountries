@@ -1362,7 +1362,6 @@ b_rotterdam={
 #--- 3.3. County of Westfriesland ---
 
 c_westfriesland={
-	custom=yes
 	pattern="pattern_solid.dds"
 	color1=red
 	color2=white
@@ -1632,7 +1631,6 @@ b_ommen={
 }
 
 b_kampen={
-	custom=yes
 	pattern="pattern_solid.dds"
 	color1=blue
 	color2=yellow
@@ -1652,7 +1650,6 @@ b_kampen={
 }
 
 b_almelo={
-	custom=yes
 	pattern="pattern_solid.dds"
 	color1=blue
 	color2=white

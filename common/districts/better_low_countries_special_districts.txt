@@ -1,4 +1,4 @@
-notre_dame_amiens_01_district = {
+﻿notre_dame_amiens_01_district = {
 	primary_building = notre_dame_amiens_01
 
 	#Fallback

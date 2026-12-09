@@ -286,6 +286,7 @@ better_low_countries_decisions.0008 = {
 	}
 	lower_right_portrait = scope:laamp_inheritor
 	override_background = { reference = ep3_fullscreen_adventurer_positive }
+	queue_icon = "gfx/interface/icons/splash_icons/splash_laamp.dds"
 	cooldown = { days = 5 }
 
 	trigger = { exists = scope:laamp_inheritor }

@@ -1,4 +1,4 @@
-﻿d_laamp_ellert = { # Ellert
+d_laamp_ellert = { # Ellert
 	866.12.27 = {
 		liege = 0
 		holder = 941003 # Ellert
@@ -7,7 +7,6 @@
 		effect = {
 			create_landless_adventurer_title_history_effect = yes
 			set_variable = { name = adventurer_creation_reason value = flag:historical }
-			destroy_landless_title_no_dlc_effect = { DATE = 867.1.1 }
 		}
 	}
 	899.7.10 = {
@@ -25,7 +24,6 @@ d_laamp_eirikr = {
 		effect = {
 			create_landless_adventurer_title_history_effect = yes
 			set_variable = { name = adventurer_creation_reason value = flag:historical }
-			destroy_landless_title_no_dlc_effect = { DATE = 867.1.1 }
 		}
 	}
 	878.1.1 = {
@@ -42,7 +40,6 @@ d_laamp_radboud = {
 		effect = {
 			create_landless_adventurer_title_history_effect = yes
 			set_variable = { name = adventurer_creation_reason value = flag:historical }
-			destroy_landless_title_no_dlc_effect = { DATE = 867.1.1 }
 		}
 	}
 	878.1.1 = {

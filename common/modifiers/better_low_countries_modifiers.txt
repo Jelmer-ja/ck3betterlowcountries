@@ -2,33 +2,33 @@
 	icon = county_modifier_development_positive
 	build_speed = -0.1
 	build_gold_cost = -0.05
-	development_growth_factor = small_development_growth_gain
+	prosperity_growth_factor = small_prosperity_growth_gain
 }
 
 new_frisia_modifier = {
 	icon = county_modifier_development_positive
 	build_speed = -0.1
 	build_gold_cost = -0.05
-	development_growth_factor = small_development_growth_gain
+	prosperity_growth_factor = small_prosperity_growth_gain
 }
 
 new_saxony_modifier = {
 	icon = county_modifier_development_positive
 	build_speed = -0.1
 	build_gold_cost = -0.05
-	development_growth_factor = small_development_growth_gain
+	prosperity_growth_factor = small_prosperity_growth_gain
 }
 
 new_netherlands_modifier = {
 	icon = county_modifier_development_positive
 	build_speed = -0.1
 	build_gold_cost = -0.05
-	development_growth_factor = small_development_growth_gain
+	prosperity_growth_factor = small_prosperity_growth_gain
 }
 
 viking_unrest_modifier = {
 	icon = dread_negative
-	county_opinion_add = -30
+	popular_opinion_add = -30
 }
 
 artifact_blc_key_to_happiness_modifier = {
